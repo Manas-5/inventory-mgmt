@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/lib/generated/prisma
+
+# personal notes — not for sharing
+**/NOTES.md
+/fix-stack-server.md
+
+# Claude Code local config
+/.agents
+/skills-lock.json
